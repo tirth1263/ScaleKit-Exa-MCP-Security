@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">ScaleKit Exa MCP Security</title>
+  <desc id="desc">Secure web intelligence for AI agents</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06110d"/><stop offset="1" stop-color="#0b2b21"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#21e39b" stop-opacity=".32"/><stop offset="1" stop-color="#21e39b" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#78e9bd" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1060" cy="90" r="250" fill="url(#glow)"/>
+  <g transform="translate(78 70)">
+    <rect width="62" height="62" rx="16" fill="#21e39b"/>
+    <path d="M14 45h9V31h-9zm14 0h9V22h-9zm14 0h9V12h-9z" fill="#07130f"/>
+  </g>
+  <text x="162" y="105" fill="#9eb9ae" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3">SCALEKIT × EXA</text>
+  <text x="78" y="190" fill="#f5f7f2" font-family="Georgia, serif" font-size="58" font-weight="500">Secure MCP Search</text>
+  <text x="80" y="235" fill="#9eb0a8" font-family="Arial, sans-serif" font-size="22">Production-ready web intelligence for AI agents.</text>
+  <g transform="translate(80 277)" font-family="Arial, sans-serif" font-size="15" font-weight="700">
+    <rect width="130" height="38" rx="19" fill="#21e39b" fill-opacity=".13" stroke="#21e39b" stroke-opacity=".35"/><text x="22" y="25" fill="#69edbd">OAuth 2.1</text>
+    <rect x="145" width="195" height="38" rx="19" fill="#21e39b" fill-opacity=".13" stroke="#21e39b" stroke-opacity=".35"/><text x="168" y="25" fill="#69edbd">Streamable HTTP</text>
+    <rect x="355" width="162" height="38" rx="19" fill="#21e39b" fill-opacity=".13" stroke="#21e39b" stroke-opacity=".35"/><text x="378" y="25" fill="#69edbd">3 Exa tools</text>
+  </g>
+  <g transform="translate(890 109)">
+    <path d="M100 0l82 30-12 105-70 61-70-61L18 30z" fill="#123a2c" stroke="#21e39b" stroke-opacity=".55" stroke-width="2"/>
+    <rect x="69" y="83" width="62" height="52" rx="10" fill="#21e39b"/>
+    <path d="M80 84V65a20 20 0 0140 0v19" fill="none" stroke="#21e39b" stroke-width="10"/>
+    <circle cx="100" cy="105" r="7" fill="#07130f"/><path d="M100 110v12" stroke="#07130f" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

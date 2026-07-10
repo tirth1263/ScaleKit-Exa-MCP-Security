@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scalekit-exa-mcp-security"
+version = "1.0.0"
+description = "A production-ready Exa Search MCP server protected by ScaleKit OAuth 2.1"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+license = { text = "MIT" }
+authors = [{ name = "Tirth Rank" }]
+keywords = ["mcp", "exa", "scalekit", "fastapi", "oauth", "ai-agents"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Framework :: FastAPI",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+]
+dependencies = [
+  "fastapi==0.139.0",
+  "httpx==0.28.1",
+  "mcp==1.28.1",
+  "pydantic==2.13.4",
+  "python-dotenv==1.2.2",
+  "scalekit-sdk-python==2.13.0",
+  "uvicorn[standard]==0.51.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.1.1",
+  "pytest-asyncio==1.4.0",
+  "ruff==0.15.21",
+]
+
+[project.scripts]
+scalekit-exa-mcp = "scalekit_exa_mcp.main:run"
+
+[project.urls]
+Homepage = "https://tirth1263.github.io/ScaleKit-Exa-MCP-Security/"
+Repository = "https://github.com/tirth1263/ScaleKit-Exa-MCP-Security"
+Issues = "https://github.com/tirth1263/ScaleKit-Exa-MCP-Security/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scalekit_exa_mcp"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"web" = "scalekit_exa_mcp/web"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = [
+  "ignore::pydantic.warnings.PydanticDeprecatedSince20",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501"]

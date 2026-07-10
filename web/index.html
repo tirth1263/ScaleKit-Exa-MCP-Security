@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07130f" />
+    <meta
+      name="description"
+      content="A production-ready Exa Search MCP server secured by ScaleKit OAuth 2.1 and built on FastAPI."
+    />
+    <meta property="og:title" content="ScaleKit × Exa MCP Security" />
+    <meta
+      property="og:description"
+      content="Secure web intelligence for AI agents—three Exa tools, one standards-based MCP endpoint."
+    />
+    <meta property="og:type" content="website" />
+    <title>ScaleKit × Exa · Secure MCP Search</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="ScaleKit Exa home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>ScaleKit <b>×</b> Exa</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span><span class="sr-only">Toggle menu</span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#tools">Tools</a>
+          <a href="#security">Security</a>
+          <a href="#quickstart">Quickstart</a>
+          <a href="#architecture">Architecture</a>
+          <a class="nav-cta" href="https://github.com/tirth1263/ScaleKit-Exa-MCP-Security">View source <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" id="top">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> OAuth-protected · Streamable HTTP</div>
+          <h1>Web intelligence for agents, <em>secured by design.</em></h1>
+          <p class="hero-lede">
+            Give any MCP-compatible AI client high-quality Exa search without handing it an API key.
+            ScaleKit validates every request before FastAPI routes it to one of three purpose-built tools.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#quickstart">Connect a client <span>→</span></a>
+            <a class="button secondary" href="https://github.com/tirth1263/ScaleKit-Exa-MCP-Security">Explore the code <span>↗</span></a>
+          </div>
+          <div class="hero-proof" aria-label="Technology highlights">
+            <span><i>✓</i> OAuth 2.1</span>
+            <span><i>✓</i> RFC 9728 discovery</span>
+            <span><i>✓</i> MCP Streamable HTTP</span>
+          </div>
+        </div>
+
+        <div class="console-wrap" aria-label="Example authenticated request">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="console">
+            <div class="console-bar">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <span class="console-title">secure-search.json</span>
+              <span class="secure-label">● protected</span>
+            </div>
+            <div class="flow-step">
+              <span class="step-number">01</span>
+              <div><small>MCP client</small><strong>tools/call</strong></div>
+              <span class="step-state">request</span>
+            </div>
+            <div class="flow-line"><span></span></div>
+            <div class="flow-step active">
+              <span class="step-number">02</span>
+              <div><small>ScaleKit OAuth</small><strong>Bearer token verified</strong></div>
+              <span class="step-state">authorized</span>
+            </div>
+            <div class="flow-line"><span></span></div>
+            <div class="flow-step">
+              <span class="step-number">03</span>
+              <div><small>Exa Search API</small><strong>Grounded results</strong></div>
+              <span class="step-state">200 OK</span>
+            </div>
+            <pre><code><span class="dim">{</span>
+  <span class="key">"tool"</span>: <span class="string">"exa_search"</span>,
+  <span class="key">"query"</span>: <span class="string">"latest agent security research"</span>,
+  <span class="key">"num_results"</span>: <span class="number">10</span>
+<span class="dim">}</span></code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics shell reveal" aria-label="Project summary">
+        <div><strong>3</strong><span>Focused MCP tools</span></div>
+        <div><strong>1</strong><span>Protected endpoint</span></div>
+        <div><strong>100</strong><span>Results per request</span></div>
+        <div><strong>0</strong><span>API keys exposed to clients</span></div>
+      </section>
+
+      <section class="section shell" id="tools">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Tool surface</span>
+          <h2>Everything an agent needs to research the web.</h2>
+          <p>Small, predictable tools with structured responses—easy for models to select and developers to audit.</p>
+        </div>
+        <div class="tool-grid">
+          <article class="tool-card reveal">
+            <div class="tool-top"><span class="tool-icon search-icon">⌕</span><span class="tool-index">01</span></div>
+            <h3>exa_search</h3>
+            <p>Semantic, instant, fast, or deep web search with domain, category, date, locale, and moderation controls.</p>
+            <div class="tag-row"><span>query</span><span>search_type</span><span>num_results</span><span>+ 10</span></div>
+            <a href="#api">View parameters <span>→</span></a>
+          </article>
+          <article class="tool-card featured reveal">
+            <div class="popular">Content enrichment</div>
+            <div class="tool-top"><span class="tool-icon">≡</span><span class="tool-index">02</span></div>
+            <h3>exa_get_contents</h3>
+            <p>Turn Exa result IDs into clean page text, relevant highlights, AI summaries, and freshness statuses.</p>
+            <div class="tag-row"><span>ids</span><span>highlights</span><span>livecrawl</span><span>+ 3</span></div>
+            <a href="#api">View parameters <span>→</span></a>
+          </article>
+          <article class="tool-card reveal">
+            <div class="tool-top"><span class="tool-icon">≈</span><span class="tool-index">03</span></div>
+            <h3>exa_find_similar</h3>
+            <p>Discover semantically related pages from one trusted URL, with the same filters and content options.</p>
+            <div class="tag-row"><span>url</span><span>include_domains</span><span>summary</span><span>+ 6</span></div>
+            <a href="#api">View parameters <span>→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="security-band" id="security">
+        <div class="shell security-layout">
+          <div class="security-copy reveal">
+            <span class="section-kicker light">Security model</span>
+            <h2>Your Exa key stays server-side. Every tool call proves who sent it.</h2>
+            <p>
+              The public surface is intentionally narrow. Health checks and OAuth metadata are discoverable;
+              the MCP transport fails closed until ScaleKit validates issuer, audience, signature, expiry, and scope.
+            </p>
+            <ul class="check-list">
+              <li><span>✓</span><div><strong>Standards-based discovery</strong><small>RFC 9728 metadata and WWW-Authenticate challenges</small></div></li>
+              <li><span>✓</span><div><strong>Least-privilege scopes</strong><small>Require <code>exa:read</code> before any MCP operation</small></div></li>
+              <li><span>✓</span><div><strong>Safe production defaults</strong><small>Restricted CORS, security headers, sanitized upstream errors</small></div></li>
+            </ul>
+          </div>
+          <div class="shield-visual reveal" aria-hidden="true">
+            <div class="shield-halo"></div>
+            <div class="shield">
+              <span class="lock-body"><i></i></span>
+            </div>
+            <div class="signal signal-a"><span>issuer</span><i></i></div>
+            <div class="signal signal-b"><span>audience</span><i></i></div>
+            <div class="signal signal-c"><span>scope</span><i></i></div>
+            <div class="signal signal-d"><span>expiry</span><i></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="quickstart">
+        <div class="section-heading compact reveal">
+          <span class="section-kicker">Quickstart</span>
+          <h2>From clone to connected in four steps.</h2>
+        </div>
+        <div class="quick-layout">
+          <ol class="steps reveal">
+            <li class="selected"><span>1</span><div><strong>Install</strong><small>Sync the locked Python environment</small></div></li>
+            <li><span>2</span><div><strong>Configure</strong><small>Add Exa and ScaleKit credentials</small></div></li>
+            <li><span>3</span><div><strong>Run</strong><small>Start FastAPI and the MCP transport</small></div></li>
+            <li><span>4</span><div><strong>Connect</strong><small>Point any MCP client at /exa</small></div></li>
+          </ol>
+          <div class="code-panel reveal">
+            <div class="code-tabs"><span class="active">Terminal</span><span>PowerShell / Bash</span></div>
+            <button class="copy-button" type="button" data-copy-target="setup-code">Copy</button>
+            <pre id="setup-code"><code><span class="comment"># 1. Install reproducible dependencies</span>
+<span class="prompt">$</span> uv sync --all-extras
+
+<span class="comment"># 2. Create your local configuration</span>
+<span class="prompt">$</span> cp .env.example .env
+
+<span class="comment"># 3. Start the FastAPI + MCP service</span>
+<span class="prompt">$</span> uv run main.py
+
+<span class="comment"># 4. Verify the public health endpoint</span>
+<span class="prompt">$</span> curl http://localhost:8000/health</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell architecture" id="architecture">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Architecture</span>
+          <h2>A short, observable path from prompt to source.</h2>
+        </div>
+        <div class="architecture-map reveal">
+          <div class="arch-node">
+            <span class="node-label">Client</span><strong>AI application</strong><small>Claude · Windsurf · Inspector</small>
+          </div>
+          <div class="connector"><span>Bearer token</span><i></i></div>
+          <div class="arch-node auth-node">
+            <span class="node-label">Identity</span><strong>ScaleKit</strong><small>OAuth 2.1 · scopes · discovery</small>
+          </div>
+          <div class="connector"><span>verified request</span><i></i></div>
+          <div class="arch-node">
+            <span class="node-label">Protocol</span><strong>FastAPI + MCP</strong><small>Streamable HTTP · JSON-RPC</small>
+          </div>
+          <div class="connector"><span>x-api-key</span><i></i></div>
+          <div class="arch-node exa-node">
+            <span class="node-label">Search</span><strong>Exa AI</strong><small>Web search · contents · similarity</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell api-section" id="api">
+        <div class="section-heading compact reveal">
+          <span class="section-kicker">Client configuration</span>
+          <h2>Use the same endpoint from any MCP client.</h2>
+          <p>Replace the example host with your deployed FastAPI service. The client discovers ScaleKit through the protected-resource metadata response.</p>
+        </div>
+        <div class="config-card reveal">
+          <div class="config-bar"><span>mcp.json</span><button class="copy-button dark" type="button" data-copy-target="client-code">Copy</button></div>
+          <pre id="client-code"><code>{
+  <span class="key">"mcpServers"</span>: {
+    <span class="key">"secure-exa"</span>: {
+      <span class="key">"command"</span>: <span class="string">"npx"</span>,
+      <span class="key">"args"</span>: [
+        <span class="string">"-y"</span>,
+        <span class="string">"mcp-remote"</span>,
+        <span class="string">"https://your-service.example.com/exa"</span>
+      ]
+    }
+  }
+}</code></pre>
+        </div>
+      </section>
+
+      <section class="cta-section shell reveal">
+        <div>
+          <span class="section-kicker light">Open source · MIT</span>
+          <h2>Build an agent that can search without compromising security.</h2>
+          <p>Clone the project, register your MCP resource in ScaleKit, and deploy with Docker or the included Render blueprint.</p>
+        </div>
+        <a class="button white" href="https://github.com/tirth1263/ScaleKit-Exa-MCP-Security">Open on GitHub <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell footer-inner">
+        <a class="brand footer-brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span><span>ScaleKit <b>×</b> Exa</span></a>
+        <p>Secure search infrastructure for MCP-compatible AI applications.</p>
+        <div><a href="https://github.com/tirth1263/ScaleKit-Exa-MCP-Security">GitHub</a><a href="https://www.scalekit.com/">ScaleKit</a><a href="https://exa.ai/">Exa</a></div>
+        <small>© <span id="year">2026</span> Tirth Rank. Released under the MIT License.</small>
+      </div>
+    </footer>
+  </body>
+</html>
