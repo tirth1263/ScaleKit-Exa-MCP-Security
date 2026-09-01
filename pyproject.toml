@@ -28,7 +28,7 @@ dependencies = [
   "pydantic==2.13.4",
   "python-dotenv==1.2.2",
   "scalekit-sdk-python==2.13.0",
-  "uvicorn[standard]==0.51.0",
+  "uvicorn[standard]==0.52.4",
 ]
 
 [project.optional-dependencies]
